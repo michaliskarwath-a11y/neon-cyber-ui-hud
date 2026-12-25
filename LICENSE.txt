@@ -1,0 +1,26 @@
+Neon Cyber UI & HUD Kit (120+ PNG & SVG Game Interface Assets)
+Commercial Royalty-Free License
+Copyright (c) 2026 Lackin
+
+The UI, HUD, icon, crosshair, controller prompt and badge artwork in this pack was
+designed and rendered by Lackin and is released for royalty-free use, including
+commercial use.
+
+You may:
+1. Use the assets in unlimited personal and commercial projects, including indie
+   and commercial games you sell or publish, apps, websites, videos and prototypes.
+2. Modify, recolor, resize, crop, slice (9-slice), combine and rename the assets.
+3. Ship the assets inside your finished product (game build, app, video).
+4. Use the assets in Godot, Unity, Unreal, GameMaker, Construct, HTML5/JavaScript
+   and any other engine or tool.
+5. Use the assets in trailers, store pages, streams and social posts for your project.
+
+No attribution is required. No royalties are owed.
+
+You may not:
+1. Resell, redistribute, or share the pack itself, or a substantially unchanged copy
+   of these files, as a standalone asset pack, UI kit, or stock library.
+2. Claim the raw files as your own asset pack for resale.
+3. Use the assets in trademarked logos in a way that implies endorsement by Lackin.
+
+The pack is provided as is, without warranty of any kind.
